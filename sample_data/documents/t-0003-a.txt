@@ -1,0 +1,9 @@
+Confirmation Statement
+Company Name: TUTORLY LABS LTD
+Full details of Shareholders
+Shareholding 1: 900000 ORDINARY shares held as at the date of this confirmation statement
+Name: MORGAN PLACEHOLDER
+Shareholding 2: 120000 PREFERRED shares held as at the date of this confirmation statement
+Name: HARBOURLIGHT VENTURES LLP
+Shareholding 3: 20000 PREFERRED shares held as at the date of this confirmation statement
+Name: DR. AVERY EXAMPLE

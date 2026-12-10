@@ -1,0 +1,28 @@
+# Template for your own search.
+# 1. Copy this file, e.g. to config/my_search.toml
+# 2. Change the lines marked CHANGE
+# 3. Run:  investor-finder run --config config/my_search.toml
+
+[search]
+# CHANGE: words in the names of the companies you want (any one can match).
+keywords = ["edtech", "tutoring"]
+
+# CHANGE (optional): industry codes from https://resources.companieshouse.gov.uk/sic/
+# Use [] to search by keywords only.
+sic_codes = ["85590"]                   # other education n.e.c.
+
+# CHANGE: how many companies to check. 20 takes a couple of minutes; 150 about 10-20.
+max_companies = 20
+
+[filings]
+# Only read filings made on or after this date.
+since = "2020-01-01"
+
+[ranking]
+# Only list investors found in at least this many of the companies.
+# Set to 1 to see every shareholder found.
+min_companies = 2
+
+[output]
+# Where the report is saved (this folder is never uploaded to git).
+directory = "output/my_search"

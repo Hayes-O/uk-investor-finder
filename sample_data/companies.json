@@ -1,0 +1,153 @@
+{
+  "_note": "Entirely made-up records for tests and demos. Any resemblance to real companies or people is coincidental.",
+  "companies": [
+    {
+      "company_number": "00000001",
+      "company_name": "BRIGHTPATH LEARNING LTD",
+      "company_status": "active",
+      "date_of_creation": "2019-03-12",
+      "sic_codes": [
+        "85590"
+      ],
+      "filings": [
+        {
+          "transaction_id": "t-0001-a",
+          "type": "CS01",
+          "date": "2025-03-12",
+          "document": "documents/t-0001-a.txt"
+        },
+        {
+          "transaction_id": "t-0001-b",
+          "type": "SH01",
+          "date": "2024-06-01",
+          "document": "documents/t-0001-b.txt"
+        }
+      ],
+      "pscs": [],
+      "officers": [
+        {
+          "name": "PLACEHOLDER, Morgan",
+          "officer_role": "director",
+          "appointed_on": "2019-03-12"
+        },
+        {
+          "name": "SAMPLE, Jordan",
+          "officer_role": "director",
+          "appointed_on": "2024-06-01"
+        }
+      ]
+    },
+    {
+      "company_number": "00000002",
+      "company_name": "QUILLWORKS EDUCATION LTD",
+      "company_status": "active",
+      "date_of_creation": "2020-07-01",
+      "sic_codes": [
+        "85590"
+      ],
+      "filings": [
+        {
+          "transaction_id": "t-0002-a",
+          "type": "CS01",
+          "date": "2025-07-01",
+          "document": "documents/t-0002-a.txt"
+        },
+        {
+          "transaction_id": "t-0002-b",
+          "type": "SH01",
+          "date": "2023-09-14",
+          "document": "documents/t-0002-b.txt"
+        }
+      ],
+      "pscs": [
+        {
+          "kind": "corporate-entity-person-with-significant-control",
+          "name": "NORTHBANK SEED FUND LP",
+          "notified_on": "2023-09-14"
+        }
+      ],
+      "officers": []
+    },
+    {
+      "company_number": "00000003",
+      "company_name": "TUTORLY LABS LTD",
+      "company_status": "active",
+      "date_of_creation": "2021-02-15",
+      "sic_codes": [
+        "85590"
+      ],
+      "filings": [
+        {
+          "transaction_id": "t-0003-a",
+          "type": "CS01",
+          "date": "2025-02-15",
+          "document": "documents/t-0003-a.txt"
+        }
+      ],
+      "pscs": [
+        {
+          "kind": "individual-person-with-significant-control",
+          "name": "Ms Morgan Placeholder",
+          "notified_on": "2021-02-15"
+        }
+      ],
+      "officers": [
+        {
+          "name": "PLACEHOLDER, Morgan",
+          "officer_role": "director",
+          "appointed_on": "2021-02-15"
+        }
+      ]
+    },
+    {
+      "company_number": "00000004",
+      "company_name": "CHALKLINE ANALYTICS LTD",
+      "company_status": "active",
+      "date_of_creation": "2018-11-20",
+      "sic_codes": [
+        "85590"
+      ],
+      "filings": [
+        {
+          "transaction_id": "t-0004-a",
+          "type": "CS01",
+          "date": "2024-11-20",
+          "document": "documents/t-0004-a.txt"
+        },
+        {
+          "transaction_id": "t-0004-b",
+          "type": "CS01",
+          "date": "2021-01-10",
+          "document": "documents/t-0004-b.txt"
+        }
+      ],
+      "pscs": [],
+      "officers": [
+        {
+          "name": "SAMPLE, Jordan",
+          "officer_role": "director",
+          "appointed_on": "2022-01-01"
+        }
+      ]
+    },
+    {
+      "company_number": "00000005",
+      "company_name": "LANTERN CLASSROOM LTD",
+      "company_status": "active",
+      "date_of_creation": "2022-05-09",
+      "sic_codes": [
+        "85590"
+      ],
+      "filings": [
+        {
+          "transaction_id": "t-0005-a",
+          "type": "CS01",
+          "date": "2025-05-09",
+          "document": "documents/t-0005-a.txt"
+        }
+      ],
+      "pscs": [],
+      "officers": []
+    }
+  ]
+}

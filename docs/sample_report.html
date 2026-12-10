@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Investor report: demo with fictional sample data</title>
+<style>
+body { font-family: system-ui, sans-serif; max-width: 1100px; margin: 2rem auto;
+       padding: 0 1rem; color: #1f2328; line-height: 1.45; }
+h1 { font-size: 1.6rem; } h2 { margin-top: 2rem; font-size: 1.2rem; }
+table { border-collapse: collapse; width: 100%; font-size: 0.9rem; margin: 0.5rem 0 1rem; }
+th, td { border-bottom: 1px solid #d0d7de; padding: 0.35rem 0.5rem; text-align: left;
+         vertical-align: top; }
+thead th { background: #f6f8fa; }
+.note { color: #57606a; }
+</style></head><body>
+<h1>Investor report: demo with fictional sample data</h1>
+<p class="note">Generated 2026-12-10 from public Companies House filings.</p>
+<h2>Summary</h2><table><tr><th>Comparable companies searched</th><td>5</td></tr><tr><th>Share filings found (SH01 / CS01 / AR01)</th><td>2 / 6 / 0</td></tr><tr><th>Documents read successfully</th><td>7</td></tr><tr><th>Confirmation statements with no shareholder list (normal when holdings did not change)</th><td>0</td></tr><tr><th>Documents with no text (likely scanned, not read)</th><td>1</td></tr><tr><th>Documents read but not understood</th><td>0</td></tr><tr><th>Investors ranked (in at least 2 companies)</th><td>4</td></tr></table>
+<h2>Ranked investors</h2>
+<p class="note">Score = companies + 0.5 × recent companies (first seen in the
+last 24 months). Directorships (board seats) are context only.</p>
+<table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>rank</th>
+      <th>investor</th>
+      <th>type</th>
+      <th>score</th>
+      <th>companies</th>
+      <th>recent_companies</th>
+      <th>first_seen</th>
+      <th>last_seen</th>
+      <th>board_seats</th>
+      <th>linked_companies</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>1</td>
+      <td>AVERY EXAMPLE</td>
+      <td>person</td>
+      <td>4.5</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2025-02-15</td>
+      <td>2025-07-01</td>
+      <td>0</td>
+      <td>BRIGHTPATH LEARNING LTD; QUILLWORKS EDUCATION LTD; TUTORLY LABS LTD</td>
+    </tr>
+    <tr>
+      <td>2</td>
+      <td>HARBOURLIGHT VENTURES LLP</td>
+      <td>organisation</td>
+      <td>4.5</td>
+      <td>3</td>
+      <td>3</td>
+      <td>2025-02-15</td>
+      <td>2025-05-09</td>
+      <td>0</td>
+      <td>BRIGHTPATH LEARNING LTD; LANTERN CLASSROOM LTD; TUTORLY LABS LTD</td>
+    </tr>
+    <tr>
+      <td>3</td>
+      <td>NORTHBANK SEED FUND LP</td>
+      <td>organisation</td>
+      <td>3.5</td>
+      <td>3</td>
+      <td>1</td>
+      <td>2023-09-14</td>
+      <td>2025-07-01</td>
+      <td>0</td>
+      <td>BRIGHTPATH LEARNING LTD; CHALKLINE ANALYTICS LTD; QUILLWORKS EDUCATION LTD</td>
+    </tr>
+    <tr>
+      <td>4</td>
+      <td>MORGAN PLACEHOLDER</td>
+      <td>person</td>
+      <td>2.5</td>
+      <td>2</td>
+      <td>1</td>
+      <td>2021-02-15</td>
+      <td>2025-03-12</td>
+      <td>2</td>
+      <td>BRIGHTPATH LEARNING LTD; TUTORLY LABS LTD</td>
+    </tr>
+  </tbody>
+</table>
+<h2>Evidence for each ranked investor</h2>
+<table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>investor</th>
+      <th>company_name</th>
+      <th>source</th>
+      <th>date</th>
+      <th>evidence</th>
+      <th>source link</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>AVERY EXAMPLE</td>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>shareholder</td>
+      <td>2025-03-12</td>
+      <td>CS01 2025-03-12: 40,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000001/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>AVERY EXAMPLE</td>
+      <td>QUILLWORKS EDUCATION LTD</td>
+      <td>shareholder</td>
+      <td>2025-07-01</td>
+      <td>CS01 2025-07-01: 30,000 A ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000002/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>DR. AVERY EXAMPLE</td>
+      <td>TUTORLY LABS LTD</td>
+      <td>shareholder</td>
+      <td>2025-02-15</td>
+      <td>CS01 2025-02-15: 20,000 PREFERRED shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000003/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>HARBOURLIGHT VENTURES LLP</td>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>shareholder</td>
+      <td>2025-03-12</td>
+      <td>CS01 2025-03-12: 15,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000001/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>HARBOURLIGHT VENTURES LLP</td>
+      <td>LANTERN CLASSROOM LTD</td>
+      <td>shareholder</td>
+      <td>2025-05-09</td>
+      <td>CS01 2025-05-09: 50,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000005/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>HARBOURLIGHT VENTURES LLP</td>
+      <td>TUTORLY LABS LTD</td>
+      <td>shareholder</td>
+      <td>2025-02-15</td>
+      <td>CS01 2025-02-15: 120,000 PREFERRED shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000003/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>Morgan PLACEHOLDER</td>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>officer</td>
+      <td>2019-03-12</td>
+      <td>Director</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000001/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>MORGAN PLACEHOLDER</td>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>shareholder</td>
+      <td>2025-03-12</td>
+      <td>CS01 2025-03-12: 600,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000001/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>Ms Morgan Placeholder</td>
+      <td>TUTORLY LABS LTD</td>
+      <td>psc</td>
+      <td>2021-02-15</td>
+      <td>Person with significant control (25%+)</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000003/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>Morgan PLACEHOLDER</td>
+      <td>TUTORLY LABS LTD</td>
+      <td>officer</td>
+      <td>2021-02-15</td>
+      <td>Director</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000003/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>MORGAN PLACEHOLDER</td>
+      <td>TUTORLY LABS LTD</td>
+      <td>shareholder</td>
+      <td>2025-02-15</td>
+      <td>CS01 2025-02-15: 900,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000003/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>NORTHBANK SEED FUND LP</td>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>shareholder</td>
+      <td>2025-03-12</td>
+      <td>CS01 2025-03-12: 80,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000001/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>NORTHBANK SEED FUND LP</td>
+      <td>CHALKLINE ANALYTICS LTD</td>
+      <td>shareholder</td>
+      <td>2024-11-20</td>
+      <td>CS01 2024-11-20: 60,000 ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000004/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>NORTHBANK SEED FUND LP</td>
+      <td>QUILLWORKS EDUCATION LTD</td>
+      <td>psc</td>
+      <td>2023-09-14</td>
+      <td>Person with significant control (25%+)</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000002/filing-history">open</a></td>
+    </tr>
+    <tr>
+      <td>NORTHBANK SEED FUND LP</td>
+      <td>QUILLWORKS EDUCATION LTD</td>
+      <td>shareholder</td>
+      <td>2025-07-01</td>
+      <td>CS01 2025-07-01: 250,000 A ORDINARY shares</td>
+      <td><a href="https://find-and-update.company-information.service.gov.uk/company/00000002/filing-history">open</a></td>
+    </tr>
+  </tbody>
+</table>
+<h2>Share allotments stated in SH01 filings</h2>
+<p class="note">SH01 forms state the shares issued and the price paid, but not who
+bought them.</p>
+<table class="dataframe data">
+  <thead>
+    <tr style="text-align: right;">
+      <th>company_name</th>
+      <th>date</th>
+      <th>share_class</th>
+      <th>shares</th>
+      <th>amount_paid_per_share</th>
+      <th>currency</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>BRIGHTPATH LEARNING LTD</td>
+      <td>2024-06-01</td>
+      <td>ORDINARY</td>
+      <td>135000</td>
+      <td>2.5</td>
+      <td>GBP</td>
+    </tr>
+    <tr>
+      <td>QUILLWORKS EDUCATION LTD</td>
+      <td>2023-09-14</td>
+      <td>A ORDINARY</td>
+      <td>280000</td>
+      <td>1.2</td>
+      <td>GBP</td>
+    </tr>
+  </tbody>
+</table>
+<h2>How to read this report</h2>
+<p>Every row above is taken from a filing. The tool makes two judgement calls:</p>
+<ul><li><strong>Person or organisation.</strong> The <em>type</em> column is decided from words in the name (for example LLP, Fund, Ventures, Limited). An unusually named company may be labelled as a person.</li><li><strong>Name matching.</strong> Names are compared after removing titles, punctuation and legal endings (LTD, LLP...), so &quot;Dr Jane Example&quot; and &quot;JANE EXAMPLE&quot; count as one investor. Two different people with the same name would be merged, and spelling variants of one investor appear separately.</li></ul>
+<h2>Limitations</h2>
+<ul><li>Scanned paper filings have no text layer and are counted above, not read.</li><li>Holdings held through nominees appear under the nominee&#x27;s name.</li><li>Persons with significant control are generally only holders of 25% or more.</li><li>Confirmation statements only list shareholders yearly, and often only on change, so recent investors may not show yet.</li></ul>
+</body></html>

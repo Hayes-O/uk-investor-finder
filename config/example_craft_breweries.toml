@@ -1,0 +1,20 @@
+# Ready-made example: who invests in more than one UK craft brewery?
+# Needs only your API key in .env. Run:
+#     investor-finder run --config config/example_craft_breweries.toml
+# It checks 150 active breweries and every share filing they have made since 2018
+# (several hundred documents), so expect it to take about 10-20 minutes.
+
+[search]
+sic_codes = ["11050"]                   # manufacture of beer
+keywords = ["brewery", "brewing"]
+max_companies = 150
+
+[filings]
+since = "2018-01-01"
+
+[ranking]
+min_companies = 2                       # investors found in two or more breweries
+recent_months = 36
+
+[output]
+directory = "output/craft_breweries"

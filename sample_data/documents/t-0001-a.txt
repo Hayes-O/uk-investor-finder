@@ -1,0 +1,12 @@
+Confirmation Statement
+Company Name: BRIGHTPATH LEARNING LTD
+Company Number: 00000001
+Full details of Shareholders
+Shareholding 1: 600000 ORDINARY shares held as at the date of this confirmation statement
+Name: MORGAN PLACEHOLDER
+Shareholding 2: 80000 ORDINARY shares held as at the date of this confirmation statement
+Name: NORTHBANK SEED FUND LP
+Shareholding 3: 40000 ORDINARY shares held as at the date of this confirmation statement
+Name: AVERY EXAMPLE
+Shareholding 4: 15000 ORDINARY shares held as at the date of this confirmation statement
+Name: HARBOURLIGHT VENTURES LLP

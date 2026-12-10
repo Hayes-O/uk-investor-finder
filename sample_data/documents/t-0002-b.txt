@@ -1,0 +1,7 @@
+Return of Allotment of Shares
+Shares Allotted (including bonus shares)
+Class of Shares: A ORDINARY Number allotted 280000
+Currency: GBP Nominal value of each share 0.0001
+Amount paid: 1.20
+Amount unpaid: 0
+Statement of Capital (Share Capital)
